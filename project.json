@@ -1,0 +1,17 @@
+{
+  "number": 156,
+  "name": "crop-irrigation-auditor",
+  "title": "Crop Irrigation Auditor",
+  "niche": "field irrigation scheduling from soil readings",
+  "target_user": "farmers and extension workers",
+  "primary_skill": "Python time series",
+  "secondary_skills": "Auditor, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "check inputs against rules and produce remediation actions for field irrigation scheduling from soil readings.",
+  "input_data": "structured input records",
+  "expected_output": "audit report with failed rules",
+  "uniqueness": "Domain crop-irrigation addresses field irrigation scheduling from soil readings; workflow auditor uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 16,
+  "workflow_index": 6
+}
